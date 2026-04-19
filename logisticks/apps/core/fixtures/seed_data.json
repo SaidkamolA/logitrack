@@ -1,0 +1,74 @@
+[
+  {
+    "model": "cargo.cargo",
+    "pk": 9001,
+    "fields": {
+      "owner": 1,
+      "title": "20 tonna sabzi (Toshkent \u2192 Samarqand)",
+      "description": "Fixture cargo sample #1",
+      "cargo_type": "bulk",
+      "weight_kg": "20000.00",
+      "volume_m3": "45.00",
+      "price_uzs": 1800000,
+      "pickup_address": "Toshkent",
+      "pickup_lat": "41.299500",
+      "pickup_lng": "69.240100",
+      "delivery_address": "Samarqand",
+      "delivery_lat": "39.654200",
+      "delivery_lng": "66.959700",
+      "pickup_window_start": null,
+      "pickup_window_end": null,
+      "status": "open",
+      "created_at": "2026-01-10T08:00:00Z",
+      "updated_at": "2026-01-10T08:00:00Z"
+    }
+  },
+  {
+    "model": "cargo.cargo",
+    "pk": 9002,
+    "fields": {
+      "owner": 1,
+      "title": "25 tonna tsement (Qarshi \u2192 Jizzax)",
+      "description": "Fixture cargo sample #2",
+      "cargo_type": "general",
+      "weight_kg": "25000.00",
+      "volume_m3": "60.00",
+      "price_uzs": 2600000,
+      "pickup_address": "Qarshi",
+      "pickup_lat": "38.860600",
+      "pickup_lng": "65.789100",
+      "delivery_address": "Jizzax",
+      "delivery_lat": "40.115800",
+      "delivery_lng": "67.842200",
+      "pickup_window_start": null,
+      "pickup_window_end": null,
+      "status": "assigned",
+      "created_at": "2026-01-12T09:30:00Z",
+      "updated_at": "2026-01-12T09:30:00Z"
+    }
+  },
+  {
+    "model": "cargo.cargo",
+    "pk": 9003,
+    "fields": {
+      "owner": 1,
+      "title": "8 tonna mebel (Navoiy \u2192 Farg'ona)",
+      "description": "Fixture cargo sample #3",
+      "cargo_type": "general",
+      "weight_kg": "8000.00",
+      "volume_m3": "30.00",
+      "price_uzs": 1400000,
+      "pickup_address": "Navoiy",
+      "pickup_lat": "40.084400",
+      "pickup_lng": "65.379200",
+      "delivery_address": "Farg'ona",
+      "delivery_lat": "40.389400",
+      "delivery_lng": "71.787400",
+      "pickup_window_start": null,
+      "pickup_window_end": null,
+      "status": "closed",
+      "created_at": "2026-01-15T11:00:00Z",
+      "updated_at": "2026-01-15T11:00:00Z"
+    }
+  }
+]
